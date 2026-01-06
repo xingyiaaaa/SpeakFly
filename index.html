@@ -14,7 +14,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <div class="logo">
-                <a href="#">祥云圣火</a>
+                <a href="#">SparkFly</a>
             </div>
             <ul class="nav-menu">
                 <li class="nav-item dropdown">
@@ -48,6 +48,13 @@
 
     <!-- Hero 区域 -->
     <section class="hero">
+        <!-- 视频背景 -->
+        <div class="hero-video-bg">
+            <video autoplay muted loop playsinline id="heroVideo">
+                <source src="hero-drone.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
         <div class="hero-container">
             <div class="hero-content">
                 <span class="hero-badge">领先的航空科技企业</span>
@@ -65,18 +72,18 @@
                         </svg>
                     </a>
                     <a href="#contact" class="btn-secondary" data-action="scroll">预约演示</a>
-                    <a href="#" class="btn-play" id="playVideoBtn" data-action="video">
-                        <span class="play-icon">▶</span>
-                        <span>观看视频</span>
-                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 图片展示区 -->
+    <!-- 产品展示区 -->
     <section class="showcase">
         <div class="container">
+            <div class="section-header">
+                <h2>产品展示</h2>
+                <p>自主研发的高性能无人飞行系统</p>
+            </div>
             <div class="showcase-grid">
                 <!-- 主图片 -->
                 <div class="showcase-main">
@@ -104,25 +111,6 @@
             </div>
         </div>
     </section>
-
-    <!-- 视频弹窗 -->
-    <div class="video-modal" id="videoModal">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close" id="closeVideoBtn">&times;</button>
-            <div class="video-container">
-                <!-- 替换为你的视频 -->
-                <div class="video-placeholder">
-                    <!-- <p>在此处放置视频</p> -->
-                    <!-- <small>支持 mp4 或嵌入 iframe</small> -->
-                    <!-- 示例: <video src="your-video.mp4" controls></video> -->
-                     <video src="video.mp4 " controls></video>
-                    <!-- 或: <iframe src="https://..."></iframe> -->
-                     <!-- <iframe src="https://www.bilibili.com/video/BV15x411z7p4?t=30.8"></iframe> -->
-                </div>
-            </div>
-        </div>
-    </div>
 
     <!-- 数据展示区 -->
     <section class="stats">
@@ -288,13 +276,14 @@
                 <div class="about-content">
                     <h2>关于祥云圣火</h2>
                     <p>
-                        祥云圣火航空科技有限公司成立于20XX年，是一家专注于智能无人飞行系统
+                        祥云圣火航空科技有限公司是一家专注于智能无人飞行系统
                         研发与应用的高新技术企业。公司拥有完整的无人机设计、制造、测试能力，
                         以及先进的飞控算法和AI技术储备。
                     </p>
                     <p>
                         我们的团队汇聚了航空航天、人工智能、通信等领域的顶尖人才，
-                        致力于为客户提供安全、高效、智能的航空科技解决方案。
+                        致力于为客户提供安全、高效、智能的航空科技解决方案，
+                        助力各行业实现数字化转型和智能化升级。
                     </p>
                     <div class="about-stats">
                         <div class="about-stat">
@@ -321,7 +310,21 @@
             <div class="contact-content">
                 <h2>开启合作</h2>
                 <p>联系我们，了解祥云圣火如何为您的业务赋能</p>
-                <a href="mailto:contact@example.com" class="btn-primary btn-large">立即联系</a>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">商务合作</span>
+                        <span class="contact-value">business@xyshenghuo.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">客服热线</span>
+                        <span class="contact-value">400-888-8888</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">公司地址</span>
+                        <span class="contact-value">北京市海淀区科技园区</span>
+                    </div>
+                </div>
+                <a href="mailto:business@xyshenghuo.com" class="btn-primary btn-large">立即联系</a>
             </div>
         </div>
     </section>
@@ -372,7 +375,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 祥云圣火航空科技有限公司 版权所有</p>
+                <p>&copy; 2025 祥云圣火航空科技有限公司 版权所有</p>
                 <div class="footer-legal">
                     <a href="#">隐私政策</a>
                     <a href="#">使用条款</a>

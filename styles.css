@@ -6,18 +6,18 @@
 }
 
 :root {
-    /* === 主题颜色 - 可自定义 === */
-    --primary-color: #1a56db;        /* 主色调：蓝色 */
-    --primary-dark: #1e40af;         /* 主色调深色 */
-    --primary-light: #3b82f6;        /* 主色调浅色 */
-    --secondary-color: #f97316;      /* 次要色：橙色 */
-    --accent-color: #10b981;         /* 强调色：绿色 */
+    /* === 主题颜色 - 深蓝科技风格 === */
+    --primary-color: #0a2540;        /* 主色调：深蓝黑 */
+    --primary-dark: #061829;         /* 主色调深色 */
+    --primary-light: #1a4a7a;        /* 主色调浅色 */
+    --secondary-color: #00d4ff;      /* 次要色：科技蓝 */
+    --accent-color: #00b4d8;         /* 强调色：青蓝 */
 
     /* 背景颜色 */
-    --bg-dark: #0f172a;              /* 深色背景 */
-    --bg-light: #f8fafc;             /* 浅色背景 */
+    --bg-dark: #0a1628;              /* 深色背景 */
+    --bg-light: #f0f4f8;             /* 浅色背景 */
     --bg-white: #ffffff;             /* 白色背景 */
-    --bg-gradient: linear-gradient(135deg, #1a56db 0%, #7c3aed 100%);
+    --bg-gradient: linear-gradient(135deg, #0a2540 0%, #1a4a7a 50%, #0d3a5c 100%);
 
     /* 文字颜色 */
     --text-dark: #1e293b;            /* 深色文字 */
@@ -192,36 +192,46 @@ body {
     transition: 0.3s;
 }
 
-/* Hero 区域 - 居中简洁版 */
+/* Hero 区域 - 视频背景版 */
 .hero {
-    min-height: 70vh;
-    padding-top: calc(var(--nav-height) + 60px);
-    padding-bottom: 60px;
+    min-height: 100vh;
+    padding-top: var(--nav-height);
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--bg-gradient);
     position: relative;
     overflow: hidden;
 }
 
-.hero::before {
-    content: '';
+/* 视频背景 */
+.hero-video-bg {
     position: absolute;
-    top: -50%;
-    left: -50%;
-    width: 200%;
-    height: 200%;
-    background:
-        radial-gradient(circle at 20% 80%, rgba(255,255,255,0.1) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 50%),
-        radial-gradient(circle at 50% 50%, rgba(255,255,255,0.05) 0%, transparent 70%);
-    animation: heroBackground 20s ease-in-out infinite;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background: var(--bg-gradient);
 }
 
-@keyframes heroBackground {
-    0%, 100% { transform: translate(0, 0) rotate(0deg); }
-    50% { transform: translate(-2%, -2%) rotate(1deg); }
+.hero-video-bg video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        135deg,
+        rgba(10, 37, 64, 0.85) 0%,
+        rgba(26, 74, 122, 0.75) 50%,
+        rgba(10, 22, 40, 0.9) 100%
+    );
 }
 
 .hero-container {
@@ -310,42 +320,14 @@ body {
     color: var(--primary-color);
 }
 
-.btn-play {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 12px 24px;
-    color: var(--text-white);
-    text-decoration: none;
-    font-weight: 500;
-    transition: all 0.3s;
-}
-
-.btn-play:hover {
-    opacity: 0.8;
-}
-
-.play-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    background: rgba(255, 255, 255, 0.2);
-    border-radius: 50%;
-    font-size: 0.8rem;
-    transition: all 0.3s;
-}
-
-.btn-play:hover .play-icon {
-    background: rgba(255, 255, 255, 0.3);
-    transform: scale(1.1);
-}
-
-/* 图片展示区 */
+/* 产品展示区 */
 .showcase {
     padding: 80px 0;
     background: var(--bg-white);
+}
+
+.showcase .section-header {
+    margin-bottom: 40px;
 }
 
 .showcase-grid {
@@ -961,6 +943,31 @@ body {
     background: var(--bg-light);
 }
 
+/* 联系信息 */
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-label {
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.contact-value {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
 /* 页脚 */
 .footer {
     background: var(--bg-dark);
@@ -1182,6 +1189,12 @@ body {
     .about-stats {
         flex-direction: column;
         gap: 30px;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: 24px;
+        text-align: center;
     }
 
     .footer-grid {
