@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>祥云圣火航空科技有限公司</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">祥云圣火</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item dropdown">
+                    <a href="#solutions">解决方案</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">无人机系统</a></li>
+                        <li><a href="#">航空物流</a></li>
+                        <li><a href="#">智能监测</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#industries">行业应用</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">农业植保</a></li>
+                        <li><a href="#">电力巡检</a></li>
+                        <li><a href="#">应急救援</a></li>
+                        <li><a href="#">物流配送</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="#technology">核心技术</a></li>
+                <li class="nav-item"><a href="#about">关于我们</a></li>
+            </ul>
+            <a href="#contact" class="btn-primary">联系我们</a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">领先的航空科技企业</span>
+                <h1>引领航空科技创新</h1>
+                <p class="hero-subtitle">智能无人飞行系统 · 开启未来航空新时代</p>
+                <p class="hero-description">
+                    祥云圣火航空科技有限公司致力于研发下一代智能无人飞行器，
+                    为各行业提供高效、安全、可靠的航空解决方案。
+                </p>
+                <div class="hero-buttons">
+                    <a href="#solutions" class="btn-primary" data-action="scroll">
+                        <span>了解更多</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn-secondary" data-action="scroll">预约演示</a>
+                    <a href="#" class="btn-play" id="playVideoBtn" data-action="video">
+                        <span class="play-icon">▶</span>
+                        <span>观看视频</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 图片展示区 -->
+    <section class="showcase">
+        <div class="container">
+            <div class="showcase-grid">
+                <!-- 主图片 -->
+                <div class="showcase-main">
+                    <div class="image-slot" id="mainImage">
+                        <img src="" alt="主产品展示" style="display: none;">
+                        <div class="image-placeholder">
+                            <div class="placeholder-content">
+                                <span class="placeholder-icon">🚁</span>
+                                <p>主产品图片</p>
+                                <small>建议尺寸: 800 x 500</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 副图片组 -->
+                <div class="showcase-side">
+                    <div class="image-slot" id="sideImage1">
+                        <img src="" alt="产品展示1" style="display: none;">
+                        <div class="image-placeholder">
+                            <div class="placeholder-content">
+                                <span class="placeholder-icon">📷</span>
+                                <p>图片 1</p>
+                                <small>380 x 240</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image-slot" id="sideImage2">
+                        <img src="" alt="产品展示2" style="display: none;">
+                        <div class="image-placeholder">
+                            <div class="placeholder-content">
+                                <span class="placeholder-icon">📷</span>
+                                <p>图片 2</p>
+                                <small>380 x 240</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 特性标签 -->
+            <div class="feature-tags">
+                <span class="tag">自主研发</span>
+                <span class="tag">AI智能</span>
+                <span class="tag">长续航</span>
+                <span class="tag">高精度</span>
+                <span class="tag">全天候</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 视频弹窗 -->
+    <div class="video-modal" id="videoModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeVideoBtn">&times;</button>
+            <div class="video-container">
+                <!-- 替换为你的视频 -->
+                <div class="video-placeholder">
+                    <!-- <p>在此处放置视频</p> -->
+                    <!-- <small>支持 mp4 或嵌入 iframe</small> -->
+                    <!-- 示例: <video src="your-video.mp4" controls></video> -->
+                    <!-- 或: <iframe src="https://..."></iframe> -->
+                     <iframe src="https://www.bilibili.com/video/BV15x411z7p4?t=30.8"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 数据展示区 -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-header">
+                <h2>市场机遇</h2>
+                <p>低空经济正在快速增长，智能航空技术需求激增</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">5000亿</span>
+                    <span class="stat-label">2025年低空经济市场规模</span>
+                </div>
+                <div class="stat-card highlight">
+                    <span class="stat-number">1.5万亿</span>
+                    <span class="stat-label">2030年预测市场规模</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">30%+</span>
+                    <span class="stat-label">年均增长率</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 解决方案 -->
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <div class="section-header">
+                <h2>解决方案</h2>
+                <p>为各行业提供定制化的智能航空解决方案</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">🚁</div>
+                    <h3>智能无人机系统</h3>
+                    <p>自主研发的多旋翼及固定翼无人机，配备先进的飞控系统和AI算法</p>
+                    <a href="#" class="link-arrow">了解详情 →</a>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">📦</div>
+                    <h3>航空物流方案</h3>
+                    <p>端到端的无人机配送解决方案，覆盖城市末端配送到偏远地区物流</p>
+                    <a href="#" class="link-arrow">了解详情 →</a>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">📡</div>
+                    <h3>智能巡检系统</h3>
+                    <p>电力线路、石油管道、光伏电站等基础设施的自动化巡检方案</p>
+                    <a href="#" class="link-arrow">了解详情 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 行业应用 -->
+    <section id="industries" class="industries">
+        <div class="container">
+            <div class="section-header">
+                <h2>行业应用</h2>
+                <p>覆盖多个垂直领域的专业航空服务</p>
+            </div>
+            <div class="industries-grid">
+                <div class="industry-card">
+                    <div class="industry-image" style="background: linear-gradient(135deg, #2d5a27 0%, #4a7c42 100%);">
+                        <span class="industry-icon">🌾</span>
+                    </div>
+                    <div class="industry-content">
+                        <h3>农业植保</h3>
+                        <p>精准喷洒、作物监测、产量预估，提升农业生产效率</p>
+                    </div>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-image" style="background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);">
+                        <span class="industry-icon">⚡</span>
+                    </div>
+                    <div class="industry-content">
+                        <h3>电力巡检</h3>
+                        <p>输电线路自动巡检，故障检测，大幅降低人工成本和风险</p>
+                    </div>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-image" style="background: linear-gradient(135deg, #742a2a 0%, #c53030 100%);">
+                        <span class="industry-icon">🚨</span>
+                    </div>
+                    <div class="industry-content">
+                        <h3>应急救援</h3>
+                        <p>灾害搜救、物资投送、态势感知，提升应急响应能力</p>
+                    </div>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-image" style="background: linear-gradient(135deg, #744210 0%, #dd6b20 100%);">
+                        <span class="industry-icon">🏗</span>
+                    </div>
+                    <div class="industry-content">
+                        <h3>测绘建筑</h3>
+                        <p>三维建模、地形测绘、工程监理，为建设项目保驾护航</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心技术 -->
+    <section id="technology" class="technology">
+        <div class="container">
+            <div class="tech-content">
+                <div class="tech-text">
+                    <h2>云端智能管控平台</h2>
+                    <p class="tech-subtitle">祥云 Arc 系统</p>
+                    <p>基于云原生架构的无人机集群管理平台，实现：</p>
+                    <ul class="tech-features">
+                        <li>实时航迹监控与调度</li>
+                        <li>自主避障与路径规划</li>
+                        <li>多机协同作业</li>
+                        <li>数据采集与分析</li>
+                        <li>远程固件升级</li>
+                    </ul>
+                    <a href="#" class="btn-primary">了解平台</a>
+                </div>
+                <div class="tech-visual">
+                    <div class="platform-mockup">
+                        <div class="mockup-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="mockup-sidebar"></div>
+                            <div class="mockup-main">
+                                <div class="mockup-map"></div>
+                                <div class="mockup-stats">
+                                    <div class="mini-stat"></div>
+                                    <div class="mini-stat"></div>
+                                    <div class="mini-stat"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 媒体报道 -->
+    <section class="media">
+        <div class="container">
+            <h2>媒体报道</h2>
+            <div class="media-logos">
+                <div class="media-logo">新华社</div>
+                <div class="media-logo">央视财经</div>
+                <div class="media-logo">人民日报</div>
+                <div class="media-logo">科技日报</div>
+                <div class="media-logo">36氪</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>关于祥云圣火</h2>
+                    <p>
+                        祥云圣火航空科技有限公司成立于20XX年，是一家专注于智能无人飞行系统
+                        研发与应用的高新技术企业。公司拥有完整的无人机设计、制造、测试能力，
+                        以及先进的飞控算法和AI技术储备。
+                    </p>
+                    <p>
+                        我们的团队汇聚了航空航天、人工智能、通信等领域的顶尖人才，
+                        致力于为客户提供安全、高效、智能的航空科技解决方案。
+                    </p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <span class="number">100+</span>
+                            <span class="label">专利技术</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="number">500+</span>
+                            <span class="label">企业客户</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="number">50万+</span>
+                            <span class="label">飞行小时</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>开启合作</h2>
+                <p>联系我们，了解祥云圣火如何为您的业务赋能</p>
+                <a href="mailto:contact@example.com" class="btn-primary btn-large">立即联系</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>祥云圣火</h3>
+                    <p>航空科技有限公司</p>
+                    <p class="footer-slogan">智领空域 · 创造未来</p>
+                </div>
+                <div class="footer-links">
+                    <h4>产品</h4>
+                    <ul>
+                        <li><a href="#">无人机系统</a></li>
+                        <li><a href="#">飞控平台</a></li>
+                        <li><a href="#">云端服务</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>行业</h4>
+                    <ul>
+                        <li><a href="#">农业植保</a></li>
+                        <li><a href="#">电力巡检</a></li>
+                        <li><a href="#">应急救援</a></li>
+                        <li><a href="#">物流配送</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>公司</h4>
+                    <ul>
+                        <li><a href="#">关于我们</a></li>
+                        <li><a href="#">新闻动态</a></li>
+                        <li><a href="#">加入我们</a></li>
+                        <li><a href="#">联系方式</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>关注我们</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">微信</a>
+                        <a href="#" class="social-icon">微博</a>
+                        <a href="#" class="social-icon">抖音</a>
+                        <a href="#" class="social-icon">B站</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 祥云圣火航空科技有限公司 版权所有</p>
+                <div class="footer-legal">
+                    <a href="#">隐私政策</a>
+                    <a href="#">使用条款</a>
+                    <a href="#">ICP备案号</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
