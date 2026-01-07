@@ -4,7 +4,6 @@ import Stats from "../components/Stats";
 import Solutions from "../components/Solutions";
 import Industries from "../components/Industries";
 import Technology from "../components/Technology";
-import Media from "../components/Media";
 import About from "../components/About";
 import Contact from "../components/Contact";
 
@@ -17,7 +16,6 @@ export default function Home() {
       <Solutions />
       <Industries />
       <Technology />
-      <Media />
       <About />
       <Contact />
     </main>

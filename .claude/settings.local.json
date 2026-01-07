@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(git add:*)",
+      "Bash(find:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\n重构项目架构：从静态HTML迁移到Next.js + TypeScript\n\n主要变更：\n- 采用 Next.js 16.1.1 + React 19 + Tailwind CSS 4 技术栈\n- 创建组件化架构 \\(Navbar, Hero, Showcase, Stats, Solutions等\\)\n- Hero区域：左侧黑色背景渐变到右侧视频，左右分栏布局\n- 添加响应式导航栏、科技感装饰动画\n- 迁移静态资源到 public/images 目录\n- 添加 README.md 和网站架构说明.md 文档\n\n🤖 Generated with [Claude Code]\\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
