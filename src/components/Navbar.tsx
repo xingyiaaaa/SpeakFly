@@ -20,9 +20,9 @@ export default function Navbar() {
       name: "解决方案",
       href: "#solutions",
       dropdown: [
-        { name: "无人机系统", href: "#" },
-        { name: "航空物流", href: "#" },
-        { name: "智能监测", href: "#" },
+        { name: "无人机系统", href: "/solutions/drones" },
+        { name: "航空物流", href: "/solutions/logistics" },
+        { name: "智能监测", href: "/solutions/monitoring" },
       ]
     },
     {

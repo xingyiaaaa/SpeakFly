@@ -1,8 +1,8 @@
 export default function Contact() {
   const contactInfo = [
-    { label: "商务合作", value: "business@xyshenghuo.com" },
-    { label: "客服热线", value: "400-888-8888" },
-    { label: "公司地址", value: "北京市海淀区科技园区" },
+    { label: "商务合作", value: "************" },
+    { label: "客服热线", value: "***-***-****" },
+    { label: "公司地址", value: "北京市石景山区金安中海财富中心A座" },
   ];
 
   return (

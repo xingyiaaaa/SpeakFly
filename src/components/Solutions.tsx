@@ -4,16 +4,19 @@ export default function Solutions() {
       icon: "🚁",
       title: "智能无人机系统",
       description: "自主研发的多旋翼及固定翼无人机，配备先进的飞控系统和AI算法",
+      href: "/solutions/drones",
     },
     {
       icon: "📦",
       title: "航空物流方案",
       description: "端到端的无人机配送解决方案，覆盖城市末端配送到偏远地区物流",
+      href: "/solutions/logistics",
     },
     {
       icon: "📡",
       title: "智能巡检系统",
       description: "电力线路、石油管道、光伏电站等基础设施的自动化巡检方案",
+      href: "/solutions/monitoring",
     },
   ];
 
@@ -46,7 +49,7 @@ export default function Solutions() {
                 {solution.description}
               </p>
               <a
-                href="#"
+                href={solution.href || "#"}
                 className="inline-flex items-center text-[#0a2540] font-medium hover:text-[#00d4ff] transition-colors group/link"
               >
                 了解详情
