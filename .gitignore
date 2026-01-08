@@ -54,3 +54,11 @@ next-env.d.ts
 *.tmp
 *.temp
 .cache/
+
+# 辅助脚本和文档（不推送到 GitHub）
+执行推送.bat
+快速推送.bat
+推送到SpeakFly.bat
+push-to-github.bat
+push-to-github.ps1
+GitHub推送指南.md
