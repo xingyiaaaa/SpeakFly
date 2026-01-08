@@ -70,38 +70,79 @@ if errorlevel 1 (
 )
 echo.
 
-REM 步骤 5: 检查远程仓库
+REM 步骤 5: 配置远程仓库并推送
 echo ========================================
-echo [步骤 5/5] 检查远程仓库配置
+echo [步骤 5/7] 配置远程仓库
 echo ========================================
-call git remote -v
+set REPO_URL=https://github.com/xingyiaaaa/Spark.git
+
+call git remote -v >nul 2>&1
 if errorlevel 1 (
-    echo [信息] 未配置远程仓库
+    echo 添加远程仓库: %REPO_URL%
+    call git remote add origin %REPO_URL%
+    if errorlevel 1 (
+        echo [错误] 添加远程仓库失败
+        pause
+        exit /b 1
+    )
+    echo [成功] 远程仓库已添加
 ) else (
-    echo [信息] 已配置远程仓库
+    echo 检查现有远程仓库...
+    call git remote get-url origin >nul 2>&1
+    if errorlevel 1 (
+        echo 添加远程仓库: %REPO_URL%
+        call git remote add origin %REPO_URL%
+    ) else (
+        echo 更新远程仓库地址: %REPO_URL%
+        call git remote set-url origin %REPO_URL%
+    )
+    echo [成功] 远程仓库已配置
 )
 echo.
 
-REM 显示下一步操作
+REM 步骤 6: 设置分支名称
 echo ========================================
-echo 本地提交完成！
+echo [步骤 6/7] 设置分支名称
 echo ========================================
+call git branch -M main
+if errorlevel 1 (
+    echo [警告] 分支设置可能失败，继续执行...
+)
 echo.
-echo 下一步：推送到 GitHub
-echo.
-echo 如果还没有 GitHub 仓库：
-echo   1. 访问 https://github.com/new 创建新仓库
-echo   2. 复制仓库的 HTTPS URL（例如：https://github.com/username/repo.git）
-echo   3. 运行以下命令：
-echo      git remote add origin [你的仓库URL]
-echo      git branch -M main
-echo      git push -u origin main
-echo.
-echo 如果已有远程仓库，直接运行：
-echo   git push -u origin main
-echo.
-echo 提示：GitHub 现在需要使用个人访问令牌（PAT）而不是密码
-echo 生成令牌：https://github.com/settings/tokens
-echo.
+
+REM 步骤 7: 推送到 GitHub
 echo ========================================
+echo [步骤 7/7] 推送到 GitHub
+echo ========================================
+echo 正在推送到: %REPO_URL%
+echo.
+echo 提示：如果要求输入用户名和密码
+echo      - 用户名：你的 GitHub 用户名
+echo      - 密码：使用个人访问令牌（PAT），不是 GitHub 密码
+echo      生成令牌：https://github.com/settings/tokens
+echo.
+call git push -u origin main
+if errorlevel 1 (
+    echo.
+    echo [错误] 推送失败
+    echo.
+    echo 可能的原因：
+    echo 1. 需要身份验证 - 请使用个人访问令牌（PAT）
+    echo 2. 网络问题 - 请检查网络连接
+    echo 3. 权限问题 - 请确认你有推送权限
+    echo.
+    echo 手动推送命令：
+    echo   git push -u origin main
+    echo.
+    pause
+    exit /b 1
+) else (
+    echo.
+    echo ========================================
+    echo [成功] 代码已成功推送到 GitHub！
+    echo ========================================
+    echo.
+    echo 查看仓库：https://github.com/xingyiaaaa/Spark
+    echo.
+)
 pause
