@@ -66,8 +66,23 @@ npm start
 - **页脚公司信息 & 版权**：`src/components/Footer.tsx`
 - **主色调 / 主题风格**：`src/globals.css`
 
-### 部署建议
+### 部署到 Vercel（推荐 ⭐）
 
-- 推荐使用 **Vercel / Netlify / 其它支持 Next.js 的平台** 一键部署
-- 如果只需要静态版本，可将 `index.html + styles.css + 相关静态资源` 直接部署到任意静态空间（如 OSS、静态托管服务等）
+**最快 5 分钟完成部署：**
+
+1. 访问 https://vercel.com 并使用 GitHub 登录
+2. 点击 "Add New..." → "Project"
+3. 选择仓库：`xingyiaaaa/SpeakFly`
+4. 点击 "Deploy"（配置会自动检测，无需修改）
+5. 等待 1-2 分钟，获得网站地址
+
+**完成！** 以后每次推送代码，网站会自动更新。
+
+📖 **详细步骤**：查看 `Vercel部署指南.md`
+
+### 其他部署方式
+
+- **Netlify**：类似 Vercel，操作简单
+- **静态版本**：使用项目中的 `index.html` + `styles.css` 部署到任意静态托管服务
+- **GitHub Pages**：需要配置静态导出（查看 `部署指南.md`）
 
